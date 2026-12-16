@@ -2,8 +2,6 @@
 
 Five short Python lessons about a skill that matters more now that AI can write the code: figuring out if it's right.
 
-[![CI](https://github.com/jmh3434/check-the-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/jmh3434/check-the-ai/actions/workflows/ci.yml)
-
 In each lesson, someone asks an AI for a function. The code looks good, the explanation sounds sure, and the first example works. Then it goes wrong. Students predict what it does, run it, find the problem, fix it, and talk about how they could have caught it sooner.
 
 ## Lessons
